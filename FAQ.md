@@ -1,10 +1,3 @@
----
-title: FAQ
-layout: default
-nav_order: 8
-description: "SmartScreen, Gatekeeper, models, save safety, legal"
----
-
 # FAQ
 
 

@@ -1,10 +1,3 @@
----
-title: Home
-layout: default
-nav_order: 1
-description: "Desktop Digimon pet for tuipet that walks your screen and chats with your local LLM"
----
-
 # digibuddy
 
 

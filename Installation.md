@@ -1,10 +1,3 @@
----
-title: Installation
-layout: default
-nav_order: 2
-description: "Installers for Windows, macOS and Linux, plus building from source"
----
-
 # Installation
 
 

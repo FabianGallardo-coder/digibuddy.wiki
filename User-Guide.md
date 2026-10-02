@@ -1,10 +1,3 @@
----
-title: User guide
-layout: default
-nav_order: 3
-description: "Controls, right-click menu, chat, reminders and model switching"
----
-
 # User guide
 
 

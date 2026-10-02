@@ -1,10 +1,3 @@
----
-title: Save watcher
-layout: default
-nav_order: 5
-description: "The read-only guarantee: how the save is found, watched and never written"
----
-
 # Save watcher
 
 

@@ -1,10 +1,3 @@
----
-title: Chat & Ollama
-layout: default
-nav_order: 4
-description: "Local LLM chat, digipedia grounding, offline fallback and privacy"
----
-
 # Chat & Ollama
 
 

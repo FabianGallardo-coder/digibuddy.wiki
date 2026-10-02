@@ -1,10 +1,3 @@
----
-title: Architecture
-layout: default
-nav_order: 6
-description: "Frontend modules, Rust backend, data flow and configuration"
----
-
 # Architecture
 
 

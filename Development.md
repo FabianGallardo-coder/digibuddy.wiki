@@ -1,10 +1,3 @@
----
-title: Development
-layout: default
-nav_order: 7
-description: "Setup, project layout, CI and the release process"
----
-
 # Development
 
 
