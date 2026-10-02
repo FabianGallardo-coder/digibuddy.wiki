@@ -1,4 +1,4 @@
-# index
+# Home
 
 
 <section class="hero">
@@ -72,21 +72,15 @@
       <h2>Documentation</h2>
       <p>Everything from first install to the Rust internals.</p>
     </div>
-    <div class="doc-grid">
-{% assign nav_pages = site.pages | where_exp: "p", "p.nav_order" | sort: "nav_order" %}
-{% for p in nav_pages %}
-{% unless p.url == page.url %}
-<a class="doc-card" href="{{ p.url | relative_url }}">
-  <span class="doc-card__icon" aria-hidden="true">{{ p.icon }}</span>
-  <span>
-    <span class="doc-card__title">{{ p.title }}</span>
-    <span class="doc-card__desc">{{ p.description }}</span>
-  </span>
-  <span class="doc-card__arrow" aria-hidden="true">→</span>
-</a>
-{% endunless %}
-{% endfor %}
-    </div>
+    * [installation](Installation)
+* [user guide](User-Guide)
+* [chat and ollama](Chat-and-Ollama)
+* [save watch](Save-Watcher)
+* [architecture](Architecture)
+* [development](Development)
+* [faq](FAQ)
+* [credits](Credits)
+
   </div>
 </section>
 
