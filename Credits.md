@@ -1,6 +1,5 @@
 # Credits & licensing
 
-
 ## The short version
 
 | What | License / owner |

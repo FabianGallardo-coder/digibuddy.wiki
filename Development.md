@@ -1,8 +1,6 @@
 # Development
 
-
 Contributions and local hacking are welcome.
-
 
 ## Prerequisites
 
@@ -91,4 +89,4 @@ Documentation lives in `docs/` and is published by GitHub Pages. After editing:
 pwsh tools/sync-wiki.ps1
 ```
 
-Next: [FAQ](faq)
+Next: <a class="btn btn-primary" href="faq">FAQ</a>

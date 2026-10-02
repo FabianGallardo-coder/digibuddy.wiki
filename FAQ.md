@@ -1,6 +1,5 @@
 # FAQ
 
-
 ## Windows warns me — "Windows protected your PC"
 
 The installer is **unsigned** (code-signing certificates cost money). Click
@@ -60,4 +59,4 @@ The code is MIT — yes. The sprites/knowledge files are derived from tuipet and
 Digimon assets and must be regenerated from your own copy (see
 [Development](development)).
 
-Next: [Credits](credits)
+Next: <a class="btn btn-primary" href="credits">Credits</a>

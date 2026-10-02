@@ -1,9 +1,7 @@
 # Installation
 
-
 Prebuilt installers for every platform live on the
 **[Releases page](https://github.com/FabianGallardo-coder/digibuddy/releases/latest)**.
-
 
 ## Prerequisites
 
@@ -67,4 +65,4 @@ Python 3 is only needed if you regenerate the game sprites — see
 - digibuddy only needs read access to your tuipet save —
   see [Save watcher](save-watch).
 
-Next: [User guide](user-guide)
+Next: <a class="btn btn-primary" href="user-guide">User guide</a>

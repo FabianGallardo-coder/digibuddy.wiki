@@ -1,9 +1,7 @@
 # Chat & Ollama
 
-
 The chat runs 100% on your machine through
 [Ollama](https://ollama.com) — no cloud, no API keys, no telemetry.
-
 
 ## How a message travels
 
@@ -61,4 +59,4 @@ Any Ollama model tag works: `ollama pull <tag>` first.
 | Telemetry / analytics | **None** — none exists |
 | Update checks | **None** — install manually from Releases |
 
-Next: [Save watcher](save-watch)
+Next: <a class="btn btn-primary" href="save-watch">Save watcher</a>

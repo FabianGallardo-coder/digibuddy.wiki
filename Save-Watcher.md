@@ -1,8 +1,6 @@
 # Save watcher
 
-
 digibuddy **never writes `save.json`**. It only mirrors what tuipet saves.
-
 
 ## Where the save is found
 
@@ -45,4 +43,4 @@ gitignored SQLite file — completely separate from the game save.
 This is what lets the pet "live" with your game without any risk of
 corruption: even a crash of digibuddy can't damage your progress.
 
-Next: [Architecture](architecture)
+Next: <a class="btn btn-primary" href="architecture">Architecture</a>

@@ -1,8 +1,6 @@
 # User guide
 
-
 How to interact with your digibuddy day to day.
-
 
 ## Controls
 
@@ -70,4 +68,4 @@ Reload the pet afterwards. Popular picks:
 Hatches, evolutions, battles, feeding — the pet has sounds for the important
 events of your tuipet game. Mute your system if the pet is at work with you.
 
-Next: [Chat & Ollama](chat-and-ollama)
+Next: <a class="btn btn-primary" href="chat-and-ollama">Chat & Ollama</a>

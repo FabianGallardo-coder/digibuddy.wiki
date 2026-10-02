@@ -1,9 +1,7 @@
 # Architecture
 
-
 Tauri 2 app: TypeScript + Vite frontend, Rust backend, transparent overlay
 window.
-
 
 ## Big picture
 
@@ -84,4 +82,4 @@ python tools/export_digidex.py   # → public/digidex.json
 
 Licensing details in [Credits](credits).
 
-Next: [Development](development)
+Next: <a class="btn btn-primary" href="development">Development</a>
