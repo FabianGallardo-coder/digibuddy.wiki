@@ -1,0 +1,11 @@
+* [Home](Home)
+* [Installation](Installation)
+* [User Guide](User-Guide)
+* [Chat & Ollama](Chat-and-Ollama)
+* [Save Watcher](Save-Watcher)
+* [Architecture](Architecture)
+* [Development](Development)
+* [FAQ](FAQ)
+* [Credits](Credits)
+---
+[Documentation site](https://fabiangallardo-coder.github.io/digibuddy) Â· [Releases](https://github.com/FabianGallardo-coder/digibuddy/releases/latest) Â· [Report issue](https://github.com/FabianGallardo-coder/digibuddy/issues)
